@@ -1,7 +1,0 @@
-<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
-    android:accessibilityEventTypes="typeWindowContentChanged|typeWindowStateChanged|typeViewTextChanged"
-    android:accessibilityFeedbackType="feedbackGeneric"
-    android:notificationTimeout="150"
-    android:canRetrieveWindowContent="true"
-    android:canPerformGestures="true"
-    android:description="Membaca teks UI yang tersedia dan membantu interaksi saat bot dijalankan." />
